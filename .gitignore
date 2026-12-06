@@ -1,0 +1,14 @@
+# Godot itself (too big for GitHub - see WHAT TO DOWNLOAD.txt)
+godot.exe
+godot_path.txt
+# per-computer settings and caches
+app/data_directory.txt
+app/.godot/
+app/logs/
+*.log
+.vs/
+# backups made while editing
+*.before-*
+# third-party tools and pictures that aren't ours to share
+tools/FModel.exe
+app/data/lens_reflection.jpg
